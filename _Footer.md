@@ -108,6 +108,7 @@ Desarrollar un videojuego 2D tipo **Endless Runner** con funcionalidad multijuga
 
 ---
 [Imagen ilustrativa](https://github.com/PazMauro/ViruzRun/blob/main/ArchivoImagen/dino.png)
+
 [Imagen ilustrativa](https://github.com/PazMauro/ViruzRun/blob/main/ArchivoImagen/dino1.png)
 
 ---
