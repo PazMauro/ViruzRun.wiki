@@ -9,7 +9,7 @@
 
 - **Dylan Gonzalez** – [dylang.deg@gmail.com](mailto:dylang.deg@gmail.com)  
 - **Mauro Paz** – [pazmauro2006@gmail.com](mailto:pazmauro2006@gmail.com)  
-- **Gael Rechusky**
+- **Gael Rechusky** - [gaeleitan@gmail.com](mailto:gaeleitan@gmail.com) 
 
 ---
 
