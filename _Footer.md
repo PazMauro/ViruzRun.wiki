@@ -26,6 +26,12 @@
 
 ## 1. Introducción
 
+El proyecto **Virus Run** consiste en el desarrollo de un videojuego 2D tipo *Endless Runner* con modalidad multijugador en línea.  
+En este juego, los participantes asumen el rol de virus digitales que recorren una red informática, enfrentándose a distintos obstáculos y utilizando *power-ups* para sobrevivir el mayor tiempo posible.  
+
+El desafío principal radica en la competencia en tiempo real entre jugadores, lo que requiere coordinación, estrategia y rapidez de reacción.  
+Además de ofrecer una experiencia divertida y dinámica, el proyecto busca aplicar conocimientos de programación, redes y diseño de videojuegos, fomentando el trabajo colaborativo y el aprendizaje práctico de nuevas herramientas tecnológicas.
+
 ---
 
 ## 2. Objetivos
