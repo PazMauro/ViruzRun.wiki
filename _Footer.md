@@ -45,9 +45,8 @@ Desarrollar un videojuego 2D tipo **Endless Runner** con funcionalidad multijuga
 1. Diseñar e implementar una jugabilidad fluida con mecánicas básicas como salto y esquiva.  
 2. Crear un entorno visual con estilo pixel art y efectos que simulen un sistema digital.  
 3. Implementar comunicación con protocolo UDP para sincronización en tiempo real.  
-4. Desarrollar un sistema de power-ups y obstáculos desafiantes.  
-5. Crear una interfaz de usuario simple e intuitiva para conexión e inicio de partidas.  
-6. Permitir la ejecución tanto en PC como en navegador web (eventualmente).
+4. Desarrollar un sistema de obstáculos como el dinosaurio de Google.  
+5. Crear una interfaz de usuario simple e intuitiva para conexión e inicio de partidas.
 
 ---
 
