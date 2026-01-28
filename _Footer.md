@@ -154,7 +154,7 @@ Desarrollar un videojuego 2D tipo **Endless Runner** con funcionalidad multijuga
 
 #### Tipos de obstáculos:
 
-- **Bugs errantes:** Obstáculos estaticos
+- **Bugs errantes:** Obstáculos estáticos
 
 #### Generación progresiva:
 
