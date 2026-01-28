@@ -27,9 +27,9 @@
 ## 1. Introducción
 
 El proyecto **Virus Run** consiste en el desarrollo de un videojuego 2D tipo *Endless Runner* con modalidad multijugador en línea.  
-En este juego, los participantes asumen el rol de virus digitales que recorren una red informática, enfrentándose a distintos obstáculos y utilizando *power-ups* para sobrevivir el mayor tiempo posible.  
+En este juego, los participantes asumen el rol de virus digitales que recorren una red informática, enfrentándose a distintos obstáculos tratando de sobrevivir el mayor tiempo posible.  
 
-El desafío principal radica en la competencia en tiempo real entre jugadores, lo que requiere coordinación, estrategia y rapidez de reacción.  
+El desafío principal radica en la competencia en tiempo real entre 2 jugadores, lo que requiere coordinación, estrategia y rapidez de reacción.  
 Además de ofrecer una experiencia divertida y dinámica, el proyecto busca aplicar conocimientos de programación, redes y diseño de videojuegos, fomentando el trabajo colaborativo y el aprendizaje práctico de nuevas herramientas tecnológicas.
 
 ---
@@ -42,8 +42,8 @@ Desarrollar un videojuego 2D tipo **Endless Runner** con funcionalidad multijuga
 
 ### Objetivos Específicos
 
-1. Diseñar e implementar una jugabilidad fluida con mecánicas básicas como salto y esquiva.  
-2. Crear un entorno visual con estilo pixel art y efectos que simulen un sistema digital.  
+1. Diseñar e implementar una jugabilidad fluida con mecánicas básicas como salto.  
+2. Crear un entorno visual con estilo pixel art y un fondo que simulen un sistema digital.  
 3. Implementar comunicación con protocolo UDP para sincronización en tiempo real.  
 4. Desarrollar un sistema de obstáculos como el dinosaurio de Google.  
 5. Crear una interfaz de usuario simple e intuitiva para conexión e inicio de partidas.
@@ -56,22 +56,21 @@ Desarrollar un videojuego 2D tipo **Endless Runner** con funcionalidad multijuga
 
 - Desarrollo de un videojuego 2D tipo **Endless Runner multijugador**.  
 - Conexión en red usando **UDP** para partidas en tiempo real.  
-- Jugabilidad básica: desplazamiento automático, salto, esquiva.  
+- Jugabilidad básica: desplazamiento automático, salto.  
 - Obstáculos dinámicos y dificultad progresiva.  
-- Sistema de power-ups (velocidad, trampas, escudos, etc.).  
-- Interfaz gráfica (menú, usuario, conexión).  
+- Interfaz gráfica (menú, pantalla del juego).  
 - Sincronización básica entre jugadores.  
 - Ejecución en PC (Windows/Linux/Mac).  
 - Modo práctica sin conexión.
 
 ### El proyecto no incluirá:
 
-- Soporte para más de 4 jugadores por partida en la versión inicial.  
+- Soporte para más de 2 jugadores por partida en la versión inicial.  
 - Modo historia, cinemáticas, o niveles.  
 - IA avanzada para enemigos.  
 - Sistema de base de datos para estadísticas.  
 - Soporte móvil o navegador (podría agregarse a futuro).
-
+- power-ups
 ---
 
 ## 4. Descripción de la propuesta
@@ -119,55 +118,43 @@ Desarrollar un videojuego 2D tipo **Endless Runner** con funcionalidad multijuga
 ---
 ## 5. Aportes
 
-### Mecánicas de Juego – *Virus Run*
+### Mecánicas de Juego – *Viruz Run*
 
 #### Carrera Infinita (Endless Runner)
 
-- Virus digitales corren por una red informática en movimiento.  
+- Viruz digitales corren por una red informática en movimiento.  
 - El escenario avanza automáticamente.  
 - Esquivar, recolectar y sobrevivir el mayor tiempo posible.
 
-#### Power-ups y Sabotajes
-
-- **Turbo de velocidad**  
-- **Cortafuegos** para bloquear rivales  
-- **Errores de sistema** para invertir controles  
-- Agrega estrategia y competencia entre jugadores.
-
 #### Multijugador Online en Tiempo Real
 
-- Juego sincronizado con **UDP**.  
-- Animaciones de posición, power-ups y colisiones en tiempo real.
+- Juego sincronizado con **UDP**.
+- colisiones en tiempo real.
 
 #### Supervivencia Competitiva
 
 - El último virus en pie gana.  
-- Se evita obstáculos, errores del sistema, sabotajes, etc.
+- Se evita obstáculos
 
 ### Sistema de Clasificación
 
-- Puntos por **tiempo sobrevivido**  
-- Ranking global y semanal
+- Puntos por **tiempo sobrevivido**
 
 ### Controles
 
 - Corre automáticamente  
 - **Salto:** W  
-- **Agacharse/esquivar:** S
-
+- **Salto:** ESPACIO
+  
 ### Sistema de puntuación
 
-- +1 punto por cada segundo vivo  
-- +5 por cada power-up  
-- +10 por cada sabotaje exitoso
+- +1 punto por cada segundo vivo 
 
 ### Diseño de niveles/obstáculos
 
 #### Tipos de obstáculos:
 
-- **Cortafuegos:** Obstáculos fijos  
-- **Bugs errantes:** Obstáculos móviles  
-- **Trampas de datos corruptos:** Ralentizan al jugador
+- **Bugs errantes:** Obstáculos estaticos
 
 #### Generación progresiva:
 
