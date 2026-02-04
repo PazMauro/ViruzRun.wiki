@@ -27,8 +27,8 @@
 El proyecto **Virus Run** consiste en el desarrollo de un videojuego 2D tipo *Endless Runner* con modalidad multijugador en línea.  
 En este juego, los participantes asumen el rol de virus digitales que recorren una red informática, enfrentándose a distintos obstáculos tratando de sobrevivir el mayor tiempo posible.  
 
-El desafío principal radica en la competencia en tiempo real entre 2 jugadores, lo que requiere coordinación, estrategia y rapidez de reacción.  
-Además de ofrecer una experiencia divertida y dinámica, el proyecto busca aplicar conocimientos de programación, redes y diseño de videojuegos, fomentando el trabajo colaborativo y el aprendizaje práctico de nuevas herramientas tecnológicas.
+El desafío principal radica en la competencia en tiempo real entre 2 jugadores, lo que requiere coordinación y rapidez de reacción.
+Además de ofrecer una experiencia divertida y dinámica, el proyecto busca aplicar conocimientos de programación, redes y diseño de videojuegos, fomentando el aprendizaje práctico de nuevas herramientas tecnológicas.
 
 ---
 
@@ -58,7 +58,7 @@ Desarrollar un videojuego 2D tipo **Endless Runner** con funcionalidad multijuga
 - Obstáculos dinámicos y dificultad progresiva.  
 - Interfaz gráfica (menú, pantalla del juego).  
 - Sincronización básica entre jugadores.  
-- Ejecución en PC (Windows/Linux/Mac).  
+- Ejecución en PC (Windows).  
 - Modo práctica sin conexión.
 
 ### El proyecto no incluirá:
@@ -75,12 +75,11 @@ Desarrollar un videojuego 2D tipo **Endless Runner** con funcionalidad multijuga
 
 ### Tácticas de trabajo
 
-- Todos participarán de todas las áreas para fomentar el aprendizaje.
 - Colaboración en pruebas, ajustes y mejoras.
 
 ### Herramientas de desarrollo y comunicación
 
-- **IDE:** Eclipse o IntelliJ + LibGDX  
+- **IDE:** Eclipse + LibGDX  
 - **Diseño visual:** Piskel (pixel art)  
 - **Comunicación:** WhatsApp + Discord  
 - **Control de versiones:** GitHub + Trello
@@ -140,8 +139,7 @@ Desarrollar un videojuego 2D tipo **Endless Runner** con funcionalidad multijuga
 
 ### Controles
 
-- Corre automáticamente  
-- **Salto:** W  
+- Corre automáticamente 
 - **Salto:** ESPACIO
   
 ### Sistema de puntuación
@@ -157,7 +155,7 @@ Desarrollar un videojuego 2D tipo **Endless Runner** con funcionalidad multijuga
 #### Generación progresiva:
 
 - Velocidad aumenta con el tiempo.  
-- Obstáculos más frecuentes y complejos.
+- Obstáculos más frecuentes y complejos a medida que se va subiendo de nivel.
 
 ---
 
